@@ -1225,17 +1225,18 @@ html body button,
 html body .office-btn,html body .office-btn:hover,
 html body .settings-btn,html body .settings-btn:hover,
 html body .mode-tabs .mode-tab,html body .mode-tabs .mode-tab:hover,
-html body .mode-tabs .mode-tab.active,html body .mode-tabs .mode-tab.active:hover,
 html body .results-tab-btn,html body .results-tab-btn:hover,
-html body .results-tab-btn.active,html body .results-tab-btn.active:hover,
-html body .office-btn.primary,html body .office-btn.primary:hover,
-html body .search-box-fluent button#searchBtn,html body .search-box-fluent button#searchBtn:hover,
 html body .filter-mini-btn,html body .filter-mini-btn:hover,
-html body .btn-confirm,html body .btn-confirm:hover,
 html body .btn-cancel,html body .btn-cancel:hover,
 html body .open-popup-badge,html body .card-3d-trigger:hover .open-popup-badge,
 html body #dropdownArrowBtn,html body #dropdownArrowBtn:hover,
 html body #dropdownArrowBtn.is-active,html body #dropdownArrowBtn.is-active:hover{color:var(--neo-btn-text)!important}
+html body .mode-tabs .mode-tab.active,html body .mode-tabs .mode-tab.active:hover,
+html body .results-tab-btn.active,html body .results-tab-btn.active:hover,
+html body .office-btn.primary,html body .office-btn.primary:hover,
+html body .search-box-fluent button#searchBtn,html body .search-box-fluent button#searchBtn:hover,
+html body .filter-mini-btn.primary,html body .filter-mini-btn.primary:hover,
+html body .btn-confirm,html body .btn-confirm:hover{color:#ffffff!important}
 html body .mode-tabs .mode-tab{animation:none!important}
 /* keep status colours that carry meaning */
 html body #closeResultsModal,html body #closeResultsModal:hover,
@@ -1956,12 +1957,12 @@ html body:not(.start-mode) #startScreen{display:none!important}
 #startScreen{display:flex;flex-direction:column;align-items:center;width:100%;max-width:520px;margin:0 auto;padding:2vh 0 10px;box-sizing:border-box}
 #startScreen .st12-hint{font-size:13px;color:var(--neo-muted);margin-bottom:6px}
 #startScreen .st12-track{position:relative;width:100%;height:calc(min(56vh,380px) + 40px);touch-action:pan-y;user-select:none}
-#startScreen .st12-card{position:absolute;left:9%;width:76%;top:10px;height:min(56vh,380px);border-radius:28px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;text-align:center;padding:20px;box-sizing:border-box;cursor:pointer;user-select:none;-webkit-tap-highlight-color:transparent;transition:transform .5s cubic-bezier(.2,.8,.2,1),opacity .5s ease,filter .5s ease}
+#startScreen .st12-card{position:absolute;left:50%;width:min(78vw,310px);margin-left:calc(min(78vw,310px) / -2);top:16px;height:min(56vh,380px);border-radius:28px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;text-align:center;padding:20px;box-sizing:border-box;cursor:pointer;user-select:none;-webkit-tap-highlight-color:transparent;transition:transform .5s cubic-bezier(.2,.8,.2,1),opacity .5s ease,filter .5s ease}
 #startScreen .st12-card.front{z-index:2;transform:none;opacity:1}
-#startScreen .st12-card.back{z-index:1;transform:translate(9%,-14px) scale(.9);opacity:.75;filter:saturate(.7)}
+#startScreen .st12-card.back{z-index:1;transform:translateY(-14px) scale(.92);opacity:.75;filter:saturate(.7)}
 #startScreen .st12-card.front:active{transform:scale(.98)}
-@keyframes st12BackL{0%{transform:none;z-index:2}45%{transform:translate(-62%,-6px) rotate(-7deg) scale(.95);z-index:2}55%{z-index:0}100%{transform:translate(9%,-14px) scale(.9);z-index:0}}
-@keyframes st12BackR{0%{transform:none;z-index:2}45%{transform:translate(62%,-6px) rotate(7deg) scale(.95);z-index:2}55%{z-index:0}100%{transform:translate(9%,-14px) scale(.9);z-index:0}}
+@keyframes st12BackL{0%{transform:none;z-index:2}45%{transform:translate(-48%,-6px) rotate(-6deg) scale(.95);z-index:2}55%{z-index:0}100%{transform:translateY(-14px) scale(.92);z-index:0}}
+@keyframes st12BackR{0%{transform:none;z-index:2}45%{transform:translate(48%,-6px) rotate(6deg) scale(.95);z-index:2}55%{z-index:0}100%{transform:translateY(-14px) scale(.92);z-index:0}}
 #startScreen .st12-card.to-back-l{animation:st12BackL .55s ease both}
 #startScreen .st12-card.to-back-r{animation:st12BackR .55s ease both}
 #startScreen .st12-card b{font-size:24px;font-weight:700}
@@ -2206,7 +2207,7 @@ html body .fx-dr-foot .fx-dr-clr{color:#e53935!important}html body .fx-dr-foot .
 /* ===== round 5 ===== */
 /* Termination Card has its own start card: no view switch inside the search */
 html body #cardsViewBtn,html body #cardsViewBtn.is-active{display:none!important}
-#startScreen .st12-card.back2{z-index:0;transform:translate(17%,-27px) scale(.81);opacity:.5;filter:saturate(.6)}
+#startScreen .st12-card.back2{z-index:0;transform:translateY(-26px) scale(.84);opacity:.5;filter:saturate(.6)}
 /* edit: double tap = inside the cell */
 html body #resultsTerm td.fx-ed{touch-action:manipulation}
 html body #resultsTerm td.fx-inl{padding:2px!important;background:var(--neo-bg)!important;box-shadow:inset 0 0 0 2px var(--neo-blue)!important}
@@ -2263,8 +2264,8 @@ html body .fx-selbar button[data-s=all]{color:var(--neo-blue)!important}
   html body #startScreen .st12-track{height:min(60vh,420px)}
   html body #startScreen .st12-card{left:50%!important;width:min(30vw,320px)!important;height:min(54vh,380px)!important;margin-left:calc(min(30vw,320px) / -2)}
   html body #startScreen .st12-card.front{transform:none!important;opacity:1!important;filter:none!important;z-index:3}
-  html body #startScreen .st12-card.back{transform:translateX(min(26vw,290px)) scale(.8)!important;opacity:.6!important;z-index:2}
-  html body #startScreen .st12-card.back2{transform:translateX(calc(-1 * min(26vw,290px))) scale(.8)!important;opacity:.6!important;z-index:2;filter:saturate(.7)}
+  html body #startScreen .st12-card.back{transform:translateX(min(31vw,330px)) scale(.8)!important;opacity:.6!important;z-index:2}
+  html body #startScreen .st12-card.back2{transform:translateX(calc(-1 * min(31vw,330px))) scale(.8)!important;opacity:.6!important;z-index:2;filter:saturate(.7)}
   html body #startScreen .st12-card.to-back-l,html body #startScreen .st12-card.to-back-r,html body #startScreen .st12-card.back.st12-peek{animation:none!important}
   html body #startScreen .st12-card.back:hover,html body #startScreen .st12-card.back2:hover{opacity:.85!important}
   /* C4 Termination Card: compact grid */
@@ -2483,7 +2484,7 @@ html body #ferruleModal #fxSugg.open{display:flex!important;position:absolute!im
     </div>
     <div class="header-actions">
       <button class="settings-btn" id="homeMenuBtn" type="button" title="Back" aria-label="Back">
-        <svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"></path><path d="M12 5l7 7-7 7"></path></svg>
+        <svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5"></path><path d="M12 19l-7-7 7-7"></path></svg>
       </button>
       <button class="settings-btn" id="themeToggleBtn" type="button" title="Light / Dark mode" aria-label="Light / Dark mode">
         <svg class="ico-moon" viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
@@ -2539,7 +2540,7 @@ html body #ferruleModal #fxSugg.open{display:flex!important;position:absolute!im
   </div>
 </main>
 
-<footer style="text-align: center; padding: 6px 12px; padding-bottom: calc(6px + env(safe-area-inset-bottom)); font-size: 9px; font-weight: 600; color: #777777; opacity: 0.7; flex-shrink: 0; z-index: 10;">
+<footer style="text-align: center; padding: 6px 12px; padding-bottom: calc(6px + env(safe-area-inset-bottom)); font-size: 9px; font-weight: 600; color: var(--neo-muted); opacity: 0.85; flex-shrink: 0; z-index: 10;">
   Designer : Mohamed Abdel-Naby Mohamed Khalil<br>All Copyrights Reserved By Designer
 </footer>
 </div>
@@ -2553,7 +2554,7 @@ html body #ferruleModal #fxSugg.open{display:flex!important;position:absolute!im
         <span class="card-head-left"><span class="neo-icon-circle"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 17c4 0 4-10 9-10s5 10 9 10"></path><rect x="1.5" y="14.5" width="5" height="5" rx="1.3"></rect><rect x="17.5" y="14.5" width="5" height="5" rx="1.3"></rect></svg></span><span class="fx-titles"><span class="fx-title">Tube Format</span><span class="fx-status app-subtitle" id="fxStatus"></span></span></span>
         <div class="fx-head-btns">
           <button class="office-btn icon-action-btn" id="fxClose" type="button" title="Back" aria-label="Back">
-            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"></path><path d="M12 5l7 7-7 7"></path></svg>
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5"></path><path d="M12 19l-7-7 7-7"></path></svg>
           </button>
         </div>
       </div>
